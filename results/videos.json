@@ -1,0 +1,50 @@
+[
+  {
+    "file": "Packaging_seed42.mp4",
+    "size": [
+      1440,
+      864
+    ],
+    "fps": 18.0,
+    "frames": 2876,
+    "seconds": 159.778,
+    "samples": 15,
+    "decoded": true
+  },
+  {
+    "file": "Factory_highlights.mp4",
+    "size": [
+      1440,
+      864
+    ],
+    "fps": 18.0,
+    "frames": 968,
+    "seconds": 53.778,
+    "samples": 15,
+    "decoded": true
+  },
+  {
+    "file": "IsaacSim_window.mp4",
+    "size": [
+      1560,
+      930
+    ],
+    "fps": 12.0,
+    "frames": 8648,
+    "seconds": 720.667,
+    "samples": 15,
+    "decoded": true
+  },
+  {
+    "file": "IsaacSim_Vision.mp4",
+    "size": [
+      1560,
+      930
+    ],
+    "fps": 12.0,
+    "frames": 9282,
+    "seconds": 773.5,
+    "samples": 15,
+    "decoded": true
+  }
+]

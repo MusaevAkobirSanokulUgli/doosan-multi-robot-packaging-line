@@ -1,0 +1,41 @@
+test_bays (__main__.Layout.test_bays) ... ok
+test_case_tool_reach (__main__.Layout.test_case_tool_reach) ... ok
+test_pack_reach (__main__.Layout.test_pack_reach) ... ok
+test_queue (__main__.Layout.test_queue) ... ok
+test_two_rows (__main__.Layout.test_two_rows) ... ok
+test_bays_distinct (__main__.RunEvidence.test_bays_distinct) ... ok
+test_missing_bottle (__main__.RunEvidence.test_missing_bottle) ... ok
+test_replay (__main__.RunEvidence.test_replay) ... ok
+test_second_stack_height (__main__.RunEvidence.test_second_stack_height) ... ok
+test_tip_detected (__main__.RunEvidence.test_tip_detected) ... ok
+test_board (__main__.Sensors.test_board) ... ok
+test_bottle_depth_loss (__main__.Sensors.test_bottle_depth_loss) ... ok
+test_case_camera_shape (__main__.Sensors.test_case_camera_shape) ... ok
+test_case_no_range (__main__.Sensors.test_case_no_range) ... ok
+test_missing_cap (__main__.Sensors.test_missing_cap) ... ok
+test_missing_corner (__main__.Sensors.test_missing_corner) ... ok
+test_mixed (__main__.Sensors.test_mixed) ... ok
+test_stack_pose (__main__.Sensors.test_stack_pose) ... ok
+test_wrong_height (__main__.Sensors.test_wrong_height) ... ok
+test_wrong_pallet (__main__.Sensors.test_wrong_pallet) ... ok
+test_full_pallet (__main__.Sequence.test_full_pallet) ... ok
+test_handoff_denied (__main__.Sequence.test_handoff_denied) ... ok
+test_latched_fault (__main__.Sequence.test_latched_fault) ... ok
+test_lost_ack (__main__.Sequence.test_lost_ack) ... ok
+test_no_double_confirmation (__main__.Sequence.test_no_double_confirmation) ... ok
+test_no_eleventh_slot (__main__.Sequence.test_no_eleventh_slot) ... ok
+test_no_overlap (__main__.Sequence.test_no_overlap) ... ok
+test_no_release_without_arm_clear (__main__.Sequence.test_no_release_without_arm_clear) ... ok
+test_nonfinite_speed (__main__.Sequence.test_nonfinite_speed) ... ok
+test_premature_load (__main__.Sequence.test_premature_load) ... ok
+test_restart (__main__.Sequence.test_restart) ... ok
+test_short_box (__main__.Sequence.test_short_box) ... ok
+test_skip_empty (__main__.Sequence.test_skip_empty) ... ok
+test_stale_ack (__main__.Sequence.test_stale_ack) ... ok
+test_stop_once (__main__.Sequence.test_stop_once) ... ok
+test_zero_without_ack_is_not_ready (__main__.Sequence.test_zero_without_ack_is_not_ready) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 3.157s
+
+OK

@@ -1,0 +1,113 @@
+[
+  {
+    "file": "scene.usdc",
+    "prims": 660,
+    "arms": [
+      "/World/Doosan",
+      "/World/R1",
+      "/World/R3"
+    ],
+    "cameras": [
+      "/World/Doosan/flange_link/RGBD/Imager",
+      "/World/Studio",
+      "/World/ThumbView",
+      "/World/EmptyEye",
+      "/World/LoadEye"
+    ],
+    "missing": [],
+    "bottles": 20,
+    "packed": 0,
+    "box_centres_m": [
+      [
+        -0.39,
+        -1.54,
+        0.028
+      ],
+      [
+        -0.39,
+        -1.54,
+        -0.066
+      ],
+      [
+        -0.39,
+        -1.54,
+        -0.16
+      ]
+    ],
+    "max_slot_error_mm": null
+  },
+  {
+    "file": "filled.usdc",
+    "prims": 660,
+    "arms": [
+      "/World/Doosan",
+      "/World/R1",
+      "/World/R3"
+    ],
+    "cameras": [
+      "/World/Doosan/flange_link/RGBD/Imager",
+      "/World/Studio",
+      "/World/ThumbView",
+      "/World/EmptyEye",
+      "/World/LoadEye"
+    ],
+    "missing": [],
+    "bottles": 20,
+    "packed": 10,
+    "box_centres_m": [
+      [
+        0.77995,
+        -0.568,
+        -0.019
+      ],
+      [
+        -0.39,
+        -1.54,
+        -0.066
+      ],
+      [
+        -0.39,
+        -1.54,
+        -0.16
+      ]
+    ],
+    "max_slot_error_mm": 2.209813000011653
+  },
+  {
+    "file": "completed.usdc",
+    "prims": 660,
+    "arms": [
+      "/World/Doosan",
+      "/World/R1",
+      "/World/R3"
+    ],
+    "cameras": [
+      "/World/Doosan/flange_link/RGBD/Imager",
+      "/World/Studio",
+      "/World/ThumbView",
+      "/World/EmptyEye",
+      "/World/LoadEye"
+    ],
+    "missing": [],
+    "bottles": 20,
+    "packed": 20,
+    "box_centres_m": [
+      [
+        1.97015,
+        -1.77027,
+        -0.11
+      ],
+      [
+        1.97014,
+        -1.32547,
+        -0.11
+      ],
+      [
+        -0.39,
+        -1.54,
+        -0.16
+      ]
+    ],
+    "max_slot_error_mm": 2.3574942783952104
+  }
+]

@@ -1,0 +1,164 @@
+[
+  {
+    "title": "ChArUco · Kamerani kalibrlash",
+    "start_s": 0,
+    "panel": "ChArUco board",
+    "end_s": 2.5
+  },
+  {
+    "title": "R1 · 1-qutini olish",
+    "start_s": 2.5,
+    "panel": "Empty case",
+    "end_s": 44.75
+  },
+  {
+    "title": "R2 · 1.01 · Yotgan butilka",
+    "start_s": 44.75,
+    "panel": "Fallen bottle",
+    "end_s": 78.25
+  },
+  {
+    "title": "R2 · 1.02 · Tik butilka",
+    "start_s": 78.25,
+    "panel": "Upright bottle",
+    "end_s": 112.25
+  },
+  {
+    "title": "R2 · 1.03 · Yotgan butilka",
+    "start_s": 112.25,
+    "panel": "Fallen bottle",
+    "end_s": 144.75
+  },
+  {
+    "title": "R2 · 1.04 · Tik butilka",
+    "start_s": 144.75,
+    "panel": "Upright bottle",
+    "end_s": 178.5
+  },
+  {
+    "title": "R2 · 1.05 · Tik butilka",
+    "start_s": 178.5,
+    "panel": "Upright bottle",
+    "end_s": 211.75
+  },
+  {
+    "title": "R2 · 1.06 · Yotgan butilka",
+    "start_s": 211.75,
+    "panel": "Fallen bottle",
+    "end_s": 244.25
+  },
+  {
+    "title": "R2 · 1.07 · Tik butilka",
+    "start_s": 244.25,
+    "panel": "Upright bottle",
+    "end_s": 279.0
+  },
+  {
+    "title": "R2 · 1.08 · Yotgan butilka",
+    "start_s": 279.0,
+    "panel": "Fallen bottle",
+    "end_s": 311.75
+  },
+  {
+    "title": "R2 · 1.09 · Yotgan butilka",
+    "start_s": 311.75,
+    "panel": "Fallen bottle",
+    "end_s": 344.25
+  },
+  {
+    "title": "R2 · 1.10 · Tik butilka",
+    "start_s": 344.25,
+    "panel": "Upright bottle",
+    "end_s": 381.5
+  },
+  {
+    "title": "R3 · 1-qutini aniqlash",
+    "start_s": 381.5,
+    "panel": "Loaded case",
+    "end_s": 383.5
+  },
+  {
+    "title": "R3 · AMR palletiga yuklash (1)",
+    "start_s": 383.5,
+    "panel": "Far pallet bay",
+    "end_s": 413.25
+  },
+  {
+    "title": "R1 · 2-qutini olish",
+    "start_s": 413.25,
+    "panel": "Empty case",
+    "end_s": 450.0
+  },
+  {
+    "title": "R2 · 2.01 · Tik butilka",
+    "start_s": 450.0,
+    "panel": "Upright bottle",
+    "end_s": 480.25
+  },
+  {
+    "title": "R2 · 2.02 · Yotgan butilka",
+    "start_s": 480.25,
+    "panel": "Fallen bottle",
+    "end_s": 507.75
+  },
+  {
+    "title": "R2 · 2.03 · Yotgan butilka",
+    "start_s": 507.75,
+    "panel": "Fallen bottle",
+    "end_s": 537.25
+  },
+  {
+    "title": "R2 · 2.04 · Tik butilka",
+    "start_s": 537.25,
+    "panel": "Upright bottle",
+    "end_s": 568.75
+  },
+  {
+    "title": "R2 · 2.05 · Tik butilka",
+    "start_s": 568.75,
+    "panel": "Upright bottle",
+    "end_s": 596.75
+  },
+  {
+    "title": "R2 · 2.06 · Yotgan butilka",
+    "start_s": 596.75,
+    "panel": "Fallen bottle",
+    "end_s": 626.0
+  },
+  {
+    "title": "R2 · 2.07 · Yotgan butilka",
+    "start_s": 626.0,
+    "panel": "Fallen bottle",
+    "end_s": 654.75
+  },
+  {
+    "title": "R2 · 2.08 · Tik butilka",
+    "start_s": 654.75,
+    "panel": "Upright bottle",
+    "end_s": 683.75
+  },
+  {
+    "title": "R2 · 2.09 · Yotgan butilka",
+    "start_s": 683.75,
+    "panel": "Fallen bottle",
+    "end_s": 714.0
+  },
+  {
+    "title": "R2 · 2.10 · Tik butilka",
+    "start_s": 714.0,
+    "panel": "Upright bottle",
+    "end_s": 745.75
+  },
+  {
+    "title": "R3 · 2-qutini aniqlash",
+    "start_s": 745.75,
+    "panel": "Loaded case",
+    "end_s": 747.5
+  },
+  {
+    "title": "R3 · AMR palletiga yuklash (2)",
+    "start_s": 747.5,
+    "panel": "Near pallet bay",
+    "end_s": 773.5
+  }
+]

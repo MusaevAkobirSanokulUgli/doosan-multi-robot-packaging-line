@@ -1,0 +1,11 @@
+{
+  "picks": 20,
+  "confirmed_frames": 100,
+  "boxes": 2,
+  "overhead_scans": 6,
+  "chapters": 27,
+  "display_updates": 2878,
+  "calibration_rms_mm": 0.14787119084589262,
+  "max_vision_xy_mm": 1.3787685560375083,
+  "max_slot_error_mm": 1.991183412412115
+}

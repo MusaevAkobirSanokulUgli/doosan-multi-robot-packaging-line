@@ -1,0 +1,331 @@
+{
+  "seed": 42,
+  "sim_s": 480.03749999999997,
+  "verified": 20,
+  "boxes": [
+    {
+      "lot": 1,
+      "stations": {
+        "stack": {
+          "site": "stack",
+          "xyz_m": [
+            -0.39037803312303454,
+            -1.5409515827856661,
+            0.027999992561340337
+          ],
+          "pixels": [
+            [
+              294,
+              566
+            ],
+            [
+              293,
+              456
+            ],
+            [
+              425,
+              566
+            ],
+            [
+              425,
+              456
+            ]
+          ],
+          "max_residual_mm": 1.765510459812675,
+          "depth_m": 1.3991999626159668
+        },
+        "out": {
+          "site": "out",
+          "xyz_m": [
+            1.9691967515793336,
+            -0.56636054867524,
+            -0.018999938774108882
+          ],
+          "pixels": [
+            [
+              295,
+              256
+            ],
+            [
+              296,
+              150
+            ],
+            [
+              423,
+              256
+            ],
+            [
+              422,
+              149
+            ]
+          ],
+          "max_residual_mm": 3.7863274846942634,
+          "depth_m": 1.446199893951416
+        },
+        "bay0": {
+          "site": "bay0",
+          "xyz_m": [
+            1.9700000000000002,
+            -1.7704284745991652,
+            -0.10999991474151612
+          ],
+          "pixels": [
+            [
+              303,
+              600
+            ],
+            [
+              303,
+              505
+            ],
+            [
+              416,
+              600
+            ],
+            [
+              416,
+              505
+            ]
+          ],
+          "max_residual_mm": 0.33602894929680704,
+          "depth_m": 1.6313998699188232
+        }
+      },
+      "box_error_mm": 0.3106714436987628,
+      "picks": [
+        {
+          "bottle": 1,
+          "pose": "fallen",
+          "replay_center_delta_mm": 0.0019,
+          "contact_ratio": 1.0,
+          "slot_error_mm": 0.852
+        },
+        {
+          "bottle": 2,
+          "pose": "upright",
+          "replay_center_delta_mm": 0.0023,
+          "contact_ratio": 1.0,
+          "slot_error_mm": 0.731
+        },
+        {
+          "bottle": 3,
+          "pose": "fallen",
+          "replay_center_delta_mm": 0.006,
+          "contact_ratio": 1.0,
+          "slot_error_mm": 0.892
+        },
+        {
+          "bottle": 4,
+          "pose": "upright",
+          "replay_center_delta_mm": 0.1533,
+          "contact_ratio": 1.0,
+          "slot_error_mm": 1.221
+        },
+        {
+          "bottle": 5,
+          "pose": "upright",
+          "replay_center_delta_mm": 0.0817,
+          "contact_ratio": 1.0,
+          "slot_error_mm": 1.136
+        },
+        {
+          "bottle": 6,
+          "pose": "fallen",
+          "replay_center_delta_mm": 0.0249,
+          "contact_ratio": 1.0,
+          "slot_error_mm": 1.3
+        },
+        {
+          "bottle": 7,
+          "pose": "upright",
+          "replay_center_delta_mm": 0.0066,
+          "contact_ratio": 1.0,
+          "slot_error_mm": 1.694
+        },
+        {
+          "bottle": 8,
+          "pose": "fallen",
+          "replay_center_delta_mm": 0.0,
+          "contact_ratio": 1.0,
+          "slot_error_mm": 1.851
+        },
+        {
+          "bottle": 9,
+          "pose": "fallen",
+          "replay_center_delta_mm": 0.0028,
+          "contact_ratio": 1.0,
+          "slot_error_mm": 1.649
+        },
+        {
+          "bottle": 10,
+          "pose": "upright",
+          "replay_center_delta_mm": 0.078,
+          "contact_ratio": 1.0,
+          "slot_error_mm": 2.239
+        }
+      ]
+    },
+    {
+      "lot": 2,
+      "stations": {
+        "stack": {
+          "site": "stack",
+          "xyz_m": [
+            -0.3904146746951992,
+            -1.5410751303861512,
+            -0.06599998931884765
+          ],
+          "pixels": [
+            [
+              297,
+              553
+            ],
+            [
+              297,
+              450
+            ],
+            [
+              421,
+              553
+            ],
+            [
+              422,
+              450
+            ]
+          ],
+          "max_residual_mm": 2.758267359266884,
+          "depth_m": 1.4931999444961548
+        },
+        "out": {
+          "site": "out",
+          "xyz_m": [
+            1.9683935009571323,
+            -0.5655573098552531,
+            -0.018999938774108882
+          ],
+          "pixels": [
+            [
+              295,
+              256
+            ],
+            [
+              296,
+              149
+            ],
+            [
+              423,
+              256
+            ],
+            [
+              422,
+              149
+            ]
+          ],
+          "max_residual_mm": 2.7314835955231933,
+          "depth_m": 1.446199893951416
+        },
+        "bay1": {
+          "site": "bay1",
+          "xyz_m": [
+            1.9700000000000002,
+            -1.3255249992283438,
+            -0.10999991474151612
+          ],
+          "pixels": [
+            [
+              303,
+              477
+            ],
+            [
+              303,
+              383
+            ],
+            [
+              416,
+              477
+            ],
+            [
+              416,
+              383
+            ]
+          ],
+          "max_residual_mm": 0.6854417035570031,
+          "depth_m": 1.6313998699188232
+        }
+      },
+      "box_error_mm": 0.4940993112843075,
+      "picks": [
+        {
+          "bottle": 11,
+          "pose": "upright",
+          "replay_center_delta_mm": 0.0104,
+          "contact_ratio": 1.0,
+          "slot_error_mm": 0.289
+        },
+        {
+          "bottle": 12,
+          "pose": "fallen",
+          "replay_center_delta_mm": 0.0141,
+          "contact_ratio": 1.0,
+          "slot_error_mm": 0.584
+        },
+        {
+          "bottle": 13,
+          "pose": "fallen",
+          "replay_center_delta_mm": 0.0097,
+          "contact_ratio": 1.0,
+          "slot_error_mm": 1.118
+        },
+        {
+          "bottle": 14,
+          "pose": "upright",
+          "replay_center_delta_mm": 0.0,
+          "contact_ratio": 1.0,
+          "slot_error_mm": 1.032
+        },
+        {
+          "bottle": 15,
+          "pose": "upright",
+          "replay_center_delta_mm": 0.0,
+          "contact_ratio": 1.0,
+          "slot_error_mm": 1.249
+        },
+        {
+          "bottle": 16,
+          "pose": "fallen",
+          "replay_center_delta_mm": 0.0009,
+          "contact_ratio": 1.0,
+          "slot_error_mm": 1.727
+        },
+        {
+          "bottle": 17,
+          "pose": "fallen",
+          "replay_center_delta_mm": 0.0025,
+          "contact_ratio": 1.0,
+          "slot_error_mm": 1.672
+        },
+        {
+          "bottle": 18,
+          "pose": "upright",
+          "replay_center_delta_mm": 0.0023,
+          "contact_ratio": 1.0,
+          "slot_error_mm": 1.932
+        },
+        {
+          "bottle": 19,
+          "pose": "fallen",
+          "replay_center_delta_mm": 0.0011,
+          "contact_ratio": 1.0,
+          "slot_error_mm": 2.232
+        },
+        {
+          "bottle": 20,
+          "pose": "upright",
+          "replay_center_delta_mm": 0.0074,
+          "contact_ratio": 1.0,
+          "slot_error_mm": 2.36
+        }
+      ]
+    }
+  ]
+}

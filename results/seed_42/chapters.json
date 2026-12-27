@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Bo‘sh quti va birinchi ikki butilka",
+    "sim_start_s": 0.6,
+    "sim_end_s": 62.145,
+    "source_in_s": 0.0,
+    "source_out_s": 20.5,
+    "highlight_in_s": 0.0
+  },
+  {
+    "title": "Birinchi qutini to‘ldirish va yuklash",
+    "sim_start_s": 201.825,
+    "sim_end_s": 239.025,
+    "source_in_s": 67.056,
+    "source_out_s": 79.5,
+    "highlight_in_s": 20.5
+  },
+  {
+    "title": "Keyingi bo‘sh quti",
+    "sim_start_s": 239.375,
+    "sim_end_s": 262.6,
+    "source_in_s": 79.611,
+    "source_out_s": 87.333,
+    "highlight_in_s": 32.944
+  },
+  {
+    "title": "Ikkinchi quti va AMR palleti",
+    "sim_start_s": 440.6,
+    "sim_end_s": 480.0375,
+    "source_in_s": 146.667,
+    "source_out_s": 159.778,
+    "highlight_in_s": 40.667
+  }
+]
