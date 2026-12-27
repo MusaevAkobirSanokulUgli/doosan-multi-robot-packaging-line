@@ -2,9 +2,9 @@
 
 A complete packaging cell in simulation: one Doosan M1013 supplies empty boxes, a second packs mixed standing and fallen bottles, and a third loads full boxes onto a pallet carried by a mobile robot.
 
-[![Demo](media/demo.gif)](videos/Factory_highlights.mp4)
+[![Demo](media/demo.gif)](https://cdn.jsdelivr.net/gh/MusaevAkobirSanokulUgli/doosan-multi-robot-packaging-line@main/videos/Factory_highlights.mp4)
 
-**[Watch the full video](videos/Factory_highlights.mp4)** · [Full camera and telemetry recording, and the live Isaac Sim vision panel](https://github.com/MusaevAkobirSanokulUgli/doosan-multi-robot-packaging-line/releases/tag/v1.0)
+**[Watch the full video](https://cdn.jsdelivr.net/gh/MusaevAkobirSanokulUgli/doosan-multi-robot-packaging-line@main/videos/Factory_highlights.mp4)** · [Full camera and telemetry recording, and the live Isaac Sim vision panel](https://github.com/MusaevAkobirSanokulUgli/doosan-multi-robot-packaging-line/releases/tag/v1.0)
 
 ![Isaac Sim](https://img.shields.io/badge/Isaac_Sim-4.5-76B900) ![Python](https://img.shields.io/badge/Python-3-3776AB) ![Validation](https://img.shields.io/badge/validation-simulation-555)
 
